@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | CALINDA QUMYLLAILA PUTRI</title>
+  <meta name="description" content="Portofolio resmi Calinda Qumyllailla Putri - Siswi SMKN 1 Blitar Jurusan Teknik Jaringan Komputer dan Telekomunikasi (TJKT)." />
+
+  <!-- Favicon SVG Ikon Jaringan Minimalis -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230284C7'/%3E%3Ccircle cx='16' cy='8' r='2.8' fill='white'/%3E%3Ccircle cx='9' cy='23' r='2.8' fill='white'/%3E%3Ccircle cx='23' cy='23' r='2.8' fill='white'/%3E%3Cpath d='M16 10.8v5.2m0 0l-5.2 5m5.2-5l5.2 5' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Stylesheet Kustom -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-[#F4F9FF] text-[#0F172A] font-sans antialiased selection:bg-[#E0F2FE] selection:text-[#0284C7]">
+
+  <!-- Dekorasi Latar Belakang Ambient Soft Blue -->
+  <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none" aria-hidden="true">
+    <div class="absolute -top-28 -right-24 w-96 h-96 rounded-full bg-[#E0F2FE]/80 blur-3xl"></div>
+    <div class="absolute top-1/3 -left-28 w-80 h-80 rounded-full bg-[#BAE6FD]/50 blur-3xl"></div>
+    <div class="absolute bottom-0 right-1/4 w-96 h-96 rounded-full bg-[#E0F2FE]/70 blur-3xl"></div>
+  </div>
+
+  <!-- =====================================================================
+       1. NAVBAR (Sticky Glassmorphism + Ikon Jaringan + Nama + Toggle ID/EN)
+  ====================================================================== -->
+  <header class="sticky top-0 z-40 bg-[#F4F9FF]/85 backdrop-blur-md border-b border-[#BAE6FD] transition-all">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Brand Kiri: Ikon Jaringan Minimalis SVG + Nama "Calinda Putri" -->
+      <a href="#beranda" class="flex items-center gap-2.5 group focus:outline-none shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#38BDF8] to-[#0284C7] text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="5" r="2.2"></circle>
+            <circle cx="5.5" cy="18" r="2.2"></circle>
+            <circle cx="18.5" cy="18" r="2.2"></circle>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 7.2v4.3m0 0l-4.8 4.6m4.8-4.6l4.8 4.6" />
+          </svg>
+        </span>
+        <span class="font-bold text-base sm:text-lg tracking-tight text-[#0F172A] group-hover:text-[#0284C7] transition-colors">
+          Calinda <span class="text-[#0284C7]">Putri</span>
+        </span>
+      </a>
+
+      <!-- Navigasi Desktop & Pengalih Bahasa -->
+      <div class="hidden md:flex items-center gap-1 lg:gap-2">
+        <ul class="flex items-center gap-1 text-sm font-medium text-[#334155]">
+          <li>
+            <a href="#tentang" data-i18n="nav_about" class="px-3.5 py-2 rounded-xl hover:bg-[#E0F2FE] hover:text-[#0284C7] transition-colors">
+              Tentang
+            </a>
+          </li>
+          <li>
+            <a href="#projek" data-i18n="nav_projects" class="px-3.5 py-2 rounded-xl hover:bg-[#E0F2FE] hover:text-[#0284C7] transition-colors">
+              Projek
+            </a>
+          </li>
+          <li>
+            <a href="#skill" data-i18n="nav_skills" class="px-3.5 py-2 rounded-xl hover:bg-[#E0F2FE] hover:text-[#0284C7] transition-colors">
+              Skill
+            </a>
+          </li>
+          <li>
+            <a href="#sertifikat" data-i18n="nav_certificates" class="px-3.5 py-2 rounded-xl hover:bg-[#E0F2FE] hover:text-[#0284C7] transition-colors">
+              Sertifikat
+            </a>
+          </li>
+          <li>
+            <a href="#kontak" data-i18n="nav_contact" class="px-3.5 py-2 rounded-xl hover:bg-[#E0F2FE] hover:text-[#0284C7] transition-colors">
+              Kontak
+            </a>
+          </li>
+        </ul>
+
+        <!-- Pemisah Vertikal -->
+        <span class="h-5 w-px bg-[#BAE6FD] mx-1.5" aria-hidden="true"></span>
+
+        <!-- Pengalih Bahasa [ ID | EN ] Desktop -->
+        <div
+          role="group"
+          aria-label="Pilih Bahasa / Select Language"
+          class="inline-flex items-center p-1 rounded-full bg-[#E0F2FE] border border-[#BAE6FD]"
+        >
+          <button
+            type="button"
+            data-lang-btn="id"
+            onclick="setLanguage('id')"
+            class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all bg-[#0284C7] text-white shadow-sm"
+          >
+            ID
+          </button>
+          <button
+            type="button"
+            data-lang-btn="en"
+            onclick="setLanguage('en')"
+            class="lang-btn px-3 py-1 rounded-full text-xs font-bold transition-all text-[#334155] hover:text-[#0F172A]"
+          >
+            EN
+          </button>
+        </div>
+      </div>
+
+      <!-- Kontrol Mobile: Toggle Bahasa + Hamburger Menu -->
+      <div class="flex md:hidden items-center gap-2">
+        <div
+          role="group"
+          aria-label="Pilih Bahasa / Select Language"
+          class="inline-flex items-center p-0.5 rounded-full bg-[#E0F2FE] border border-[#BAE6FD]"
+        >
+          <button
+            type="button"
+            data-lang-btn="id"
+            onclick="setLanguage('id')"
+            class="lang-btn px-2.5 py-1 rounded-full text-[11px] font-bold transition-all bg-[#0284C7] text-white shadow-sm"
+          >
+            ID
+          </button>
+          <button
+            type="button"
+            data-lang-btn="en"
+            onclick="setLanguage('en')"
+            class="lang-btn px-2.5 py-1 rounded-full text-[11px] font-bold transition-all text-[#334155]"
+          >
+            EN
+          </button>
+        </div>
+
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          class="p-2.5 rounded-xl text-[#0F172A] hover:bg-[#E0F2FE] focus:outline-none focus:ring-2 focus:ring-[#38BDF8] transition-colors"
+        >
+          <svg id="iconMenuOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="iconMenuClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Dropdown Menu Mobile -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white/95 backdrop-blur-md border-b border-[#BAE6FD] px-4 pt-2 pb-5 shadow-soft">
+      <ul class="flex flex-col gap-1.5 text-sm font-medium text-[#334155]">
+        <li>
+          <a href="#tentang" data-i18n="nav_about" class="mobile-nav-link block px-4 py-3 rounded-xl hover:bg-[#E0F2FE] hover:text-[#0284C7]">
+            Tentang
+          </a>
+        </li>
+        <li>
+          <a href="#projek" data-i18n="nav_projects" class="mobile-nav-link block px-4 py-3 rounded-xl hover:bg-[#E0F2FE] hover:text-[#0284C7]">
+            Projek
+          </a>
+        </li>
+        <li>
+          <a href="#skill" data-i18n="nav_skills" class="mobile-nav-link block px-4 py-3 rounded-xl hover:bg-[#E0F2FE] hover:text-[#0284C7]">
+            Skill
+          </a>
+        </li>
+        <li>
+          <a href="#sertifikat" data-i18n="nav_certificates" class="mobile-nav-link block px-4 py-3 rounded-xl hover:bg-[#E0F2FE] hover:text-[#0284C7]">
+            Sertifikat
+          </a>
+        </li>
+        <li class="pt-1">
+          <a href="#kontak" data-i18n="nav_contact" class="mobile-nav-link block text-center px-4 py-3 rounded-xl bg-[#0284C7] text-white font-semibold hover:bg-[#0369A1]">
+            Kontak
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         2. HERO SECTION (Kiri: Sapaan & Identitas | Kanan: Foto Profil pp.jpeg)
+    ====================================================================== -->
+    <section id="beranda" class="pt-10 pb-16 sm:pt-16 sm:pb-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Sisi Kiri: Sapaan, Nama Lengkap, Subjudul, Deskripsi Singkat, & Tombol CTA -->
+        <div class="lg:col-span-7 text-center lg:text-left space-y-5 order-2 lg:order-1">
+          <!-- Badge Sapaan -->
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#E0F2FE] border border-[#BAE6FD] text-[#0284C7] text-sm font-bold shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-[#38BDF8]"></span>
+            <span data-i18n="hero_greeting">Selamat Datang</span>
+          </div>
+
+          <!-- Judul Nama Lengkap -->
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#0F172A] leading-tight">
+            CALINDA QUMYLLAILA
+            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-[#0284C7] to-[#38BDF8] mt-1">
+              PUTRI
+            </span>
+          </h1>
+
+          <!-- Subjudul Sekolah & Jurusan -->
+          <p data-i18n="hero_subtitle" class="text-base sm:text-lg font-semibold text-[#0284C7]">
+            Siswi SMKN 1 Blitar • Jurusan TJKT
+          </p>
+
+          <!-- Deskripsi Singkat -->
+          <p data-i18n="hero_desc" class="text-sm sm:text-base text-[#334155] max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Berfokus pada pembelajaran Teknik Jaringan Komputer dan Telekomunikasi, administrasi infrastruktur jaringan, pengelolaan basis data, serta pengembangan aplikasi yang rapi dan bermanfaat.
+          </p>
+
+          <!-- Tombol CTA menuju Projek dan Kontak -->
+          <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+            <a
+              href="#projek"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#0284C7] hover:bg-[#0369A1] text-white font-semibold text-sm sm:text-base shadow-soft hover:shadow-soft-lg hover:-translate-y-0.5 transition-all"
+            >
+              <span data-i18n="hero_cta_projects">Lihat Projek</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a
+              href="#kontak"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-[#E0F2FE] text-[#0284C7] border border-[#BAE6FD] font-semibold text-sm sm:text-base shadow-sm hover:-translate-y-0.5 transition-all"
+            >
+              <span data-i18n="hero_cta_contact">Hubungi Saya</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Sisi Kanan: Foto Profil (pp.jpeg + Fallback Siluet Pengguna SVG) -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end order-1 lg:order-2">
+          <div class="relative group">
+            <!-- Bingkai Dekoratif Soft Blue -->
+            <div class="absolute -inset-3 rounded-[2rem] bg-gradient-to-tr from-[#BAE6FD]/80 via-[#E0F2FE] to-[#38BDF8]/30 blur-md group-hover:blur-lg transition-all"></div>
+            <div class="absolute inset-0 translate-x-3 translate-y-3 rounded-[2rem] bg-[#E0F2FE] border border-[#BAE6FD] transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
+
+            <!-- Kontainer Utama Foto Profil -->
+            <div class="relative w-60 h-60 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-[2rem] overflow-hidden bg-gradient-to-br from-[#E0F2FE] via-[#F4F9FF] to-[#BAE6FD] border-4 border-white shadow-soft-lg flex items-center justify-center">
+              <!-- Tag Gambar Utama pp.jpeg -->
+              <img
+                id="profileImage"
+                src="pp.jpeg"
+                alt="Calinda Qumyllailla Putri"
+                class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                onerror="handleImageFallback(this, 'profileFallback')"
+              />
+
+              <!-- Fallback Otomatis: Ilustrasi Siluet Ikon Pengguna (SVG) -->
+              <div
+                id="profileFallback"
+                class="hidden w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-[#38BDF8] via-[#0284C7] to-[#0369A1] text-white p-6 text-center select-none"
+              >
+                <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-white/20 backdrop-blur-sm border-2 border-white/40 flex items-center justify-center shadow-inner mb-3">
+                  <svg class="w-16 h-16 sm:w-20 sm:h-20 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 12c2.761 0 5-2.239 5-5s-2.239-5-5-5-5 2.239-5 5 2.239 5 5 5zm0 2c-3.866 0-7 2.239-7 5v1a1 1 0 001 1h12a1 1 0 001-1v-1c0-2.761-3.134-5-7-5z" />
+                  </svg>
+                </div>
+                <span class="text-xs sm:text-sm font-bold text-white tracking-wide">Calinda Qumyllailla Putri</span>
+                <span class="text-[11px] text-[#E0F2FE] mt-0.5">TJKT • SMKN 1 Blitar</span>
+              </div>
+            </div>
+
+            <!-- Badge Status di Bagian Bawah Foto -->
+            <div class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-white/95 backdrop-blur-sm border border-[#BAE6FD] px-4 py-1.5 rounded-full shadow-soft flex items-center gap-2 whitespace-nowrap">
+              <span class="w-2.5 h-2.5 rounded-full bg-[#38BDF8] animate-pulse"></span>
+              <span data-i18n="hero_badge" class="text-xs font-semibold text-[#0F172A]">Siswi TJKT • SMKN 1 Blitar</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. ABOUT ME (Tentang Saya)
+    ====================================================================== -->
+    <section id="tentang" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-5xl mx-auto">
+        <div class="bg-white rounded-3xl border border-[#BAE6FD] p-6 sm:p-10 lg:p-12 shadow-soft relative overflow-hidden">
+          <!-- Garis Aksen Atas Soft Blue -->
+          <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#38BDF8] via-[#0284C7] to-[#38BDF8]"></div>
+
+          <div class="flex flex-col md:flex-row gap-8 items-start">
+            <!-- Judul Section -->
+            <div class="md:w-1/3 space-y-3">
+              <span data-i18n="about_tag" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#E0F2FE] text-[#0284C7] text-xs font-bold uppercase tracking-wider">
+                Profil Singkat
+              </span>
+              <h2 data-i18n="about_title" class="text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
+                Tentang Saya
+              </h2>
+              <div class="w-14 h-1.5 rounded-full bg-[#0284C7]"></div>
+            </div>
+
+            <!-- Konten Deskripsi About Me -->
+            <div class="md:w-2/3 space-y-4 text-[#334155] text-base sm:text-lg leading-relaxed">
+              <p data-i18n="about_p1" class="text-[#0F172A] font-semibold">
+                Saya adalah siswi SMKN 1 Blitar jurusan TJKT (Teknik Jaringan Komputer dan Telekomunikasi).
+              </p>
+              <p data-i18n="about_p2">
+                Saya antusias mempelajari administrasi jaringan komputer, pengelolaan database, dan pengembangan aplikasi. Melalui berbagai kegiatan praktik laboratorium di sekolah maupun pembuatan projek mandiri, saya terus mengasah ketelitian dalam merancang struktur basis data, mengonfigurasi perangkat jaringan, dan membangun solusi sistem yang fungsional.
+              </p>
+
+              <!-- Info Singkat Sekolah & Jurusan -->
+              <div class="pt-3 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                  <div class="w-10 h-10 rounded-xl bg-[#E0F2FE] text-[#0284C7] flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p data-i18n="about_school_label" class="text-xs text-[#475569] font-medium">Institusi Pendidikan</p>
+                    <p class="text-sm font-bold text-[#0F172A]">SMKN 1 Blitar</p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                  <div class="w-10 h-10 rounded-xl bg-[#E0F2FE] text-[#0284C7] flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p data-i18n="about_major_label" class="text-xs text-[#475569] font-medium">Kompetensi Keahlian</p>
+                    <p data-i18n="about_major_val" class="text-sm font-bold text-[#0F172A]">Jurusan TJKT</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. PROJEK SAYA (My Projects) - databse.png & kasir.png
+    ====================================================================== -->
+    <section id="projek" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <!-- Header Section -->
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+          <span data-i18n="projects_tag" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#E0F2FE] text-[#0284C7] text-xs font-bold uppercase tracking-wider">
+            Karya &amp; Praktik
+          </span>
+          <h2 data-i18n="projects_title" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0F172A]">
+            Projek Saya
+          </h2>
+          <p data-i18n="projects_subtitle" class="text-[#334155] text-sm sm:text-base">
+            Dua projek utama di bidang perancangan basis data dan sistem aplikasi kasir. Klik kartu atau gambar untuk membuka tampilan preview layar penuh.
+          </p>
+        </div>
+
+        <!-- Grid 2 Kartu Projek -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+          <!-- PROJEK A: Projek Database (databse.png) -->
+          <article
+            role="button"
+            tabindex="0"
+            onclick="openPreviewModal('proj1Img', 'proj1Fallback', 'proj1')"
+            onkeydown="if(event.key==='Enter') this.click()"
+            class="group bg-white rounded-3xl border border-[#BAE6FD] overflow-hidden shadow-soft hover:shadow-soft-lg hover:-translate-y-1 transition-all duration-300 flex flex-col cursor-pointer text-left"
+          >
+            <!-- Area Preview Gambar -->
+            <div class="relative aspect-video w-full bg-[#E0F2FE]/60 overflow-hidden border-b border-[#BAE6FD]">
+              <img
+                id="proj1Img"
+                src="databse.png"
+                alt="Projek Database"
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                onerror="handleImageFallback(this, 'proj1Fallback')"
+              />
+
+              <!-- Fallback Ilustrasi Visual Database -->
+              <div
+                id="proj1Fallback"
+                class="hidden w-full h-full bg-gradient-to-br from-[#E0F2FE] via-[#F4F9FF] to-[#BAE6FD]/60 flex flex-col items-center justify-center p-6 text-center"
+              >
+                <div class="w-16 h-16 rounded-2xl bg-white text-[#0284C7] border border-[#BAE6FD] shadow-sm flex items-center justify-center mb-3">
+                  <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  </svg>
+                </div>
+                <span data-i18n="proj1_title" class="text-sm font-bold text-[#0F172A]">Projek Database</span>
+                <span class="text-xs text-[#0284C7] mt-1 font-medium">databse.png</span>
+              </div>
+
+              <!-- Overlay Hover Preview -->
+              <div class="absolute inset-0 bg-[#0F172A]/0 group-hover:bg-[#0F172A]/25 transition-colors flex items-center justify-center">
+                <span class="opacity-0 group-hover:opacity-100 transition-opacity px-4 py-2 rounded-full bg-white/95 text-[#0F172A] text-xs font-bold shadow-md flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-[#0284C7]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                  </svg>
+                  <span data-i18n="zoom_label">Preview Layar Penuh</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Konten Kartu Projek 1 -->
+            <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-5">
+              <div class="space-y-2.5">
+                <h3 data-i18n="proj1_title" class="text-xl font-bold text-[#0F172A] group-hover:text-[#0284C7] transition-colors">
+                  Projek Database
+                </h3>
+                <p data-i18n="proj1_desc" class="text-[#334155] text-sm sm:text-base leading-relaxed">
+                  Perancangan skema tabel, relasi antar entitas (ERD), dan pengelolaan query SQL untuk memastikan penyimpanan data terstruktur, konsisten, dan mudah diakses.
+                </p>
+              </div>
+
+              <!-- Badge Teknologi & Tombol Preview -->
+              <div class="pt-3 flex flex-wrap items-center justify-between gap-3 border-t border-[#E0F2FE]">
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 rounded-xl bg-[#E0F2FE] text-[#0284C7] text-xs font-semibold">
+                    MySQL
+                  </span>
+                  <span class="px-3 py-1 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD] text-[#0284C7] text-xs font-semibold">
+                    SQL Query
+                  </span>
+                  <span data-i18n="proj1_tag3" class="px-3 py-1 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD] text-[#334155] text-xs font-semibold">
+                    Desain ERD
+                  </span>
+                </div>
+                <span class="text-xs font-bold text-[#0284C7] group-hover:text-[#0369A1] inline-flex items-center gap-1">
+                  <span data-i18n="btn_view_detail">Lihat Preview</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJEK B: Projek Aplikasi Kasir (kasir.png) -->
+          <article
+            role="button"
+            tabindex="0"
+            onclick="openPreviewModal('proj2Img', 'proj2Fallback', 'proj2')"
+            onkeydown="if(event.key==='Enter') this.click()"
+            class="group bg-white rounded-3xl border border-[#BAE6FD] overflow-hidden shadow-soft hover:shadow-soft-lg hover:-translate-y-1 transition-all duration-300 flex flex-col cursor-pointer text-left"
+          >
+            <!-- Area Preview Gambar -->
+            <div class="relative aspect-video w-full bg-[#E0F2FE]/60 overflow-hidden border-b border-[#BAE6FD]">
+              <img
+                id="proj2Img"
+                src="kasir.png"
+                alt="Projek Kasir"
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                onerror="handleImageFallback(this, 'proj2Fallback')"
+              />
+
+              <!-- Fallback Ilustrasi Visual Aplikasi Kasir -->
+              <div
+                id="proj2Fallback"
+                class="hidden w-full h-full bg-gradient-to-br from-[#BAE6FD]/60 via-[#F4F9FF] to-[#E0F2FE] flex flex-col items-center justify-center p-6 text-center"
+              >
+                <div class="w-16 h-16 rounded-2xl bg-white text-[#0284C7] border border-[#BAE6FD] shadow-sm flex items-center justify-center mb-3">
+                  <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <span data-i18n="proj2_title" class="text-sm font-bold text-[#0F172A]">Projek Aplikasi Kasir</span>
+                <span class="text-xs text-[#0284C7] mt-1 font-medium">kasir.png</span>
+              </div>
+
+              <!-- Overlay Hover Preview -->
+              <div class="absolute inset-0 bg-[#0F172A]/0 group-hover:bg-[#0F172A]/25 transition-colors flex items-center justify-center">
+                <span class="opacity-0 group-hover:opacity-100 transition-opacity px-4 py-2 rounded-full bg-white/95 text-[#0F172A] text-xs font-bold shadow-md flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-[#0284C7]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                  </svg>
+                  <span data-i18n="zoom_label">Preview Layar Penuh</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Konten Kartu Projek 2 -->
+            <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-5">
+              <div class="space-y-2.5">
+                <h3 data-i18n="proj2_title" class="text-xl font-bold text-[#0F172A] group-hover:text-[#0284C7] transition-colors">
+                  Projek Aplikasi Kasir
+                </h3>
+                <p data-i18n="proj2_desc" class="text-[#334155] text-sm sm:text-base leading-relaxed">
+                  Aplikasi kasir (Point of Sale) untuk pencatatan transaksi penjualan, perhitungan total belanja secara otomatis, serta manajemen data produk dan laporan transaksi.
+                </p>
+              </div>
+
+              <!-- Badge Teknologi & Tombol Preview -->
+              <div class="pt-3 flex flex-wrap items-center justify-between gap-3 border-t border-[#E0F2FE]">
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 rounded-xl bg-[#E0F2FE] text-[#0284C7] text-xs font-semibold">
+                    Point of Sale
+                  </span>
+                  <span data-i18n="proj2_tag2" class="px-3 py-1 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD] text-[#0284C7] text-xs font-semibold">
+                    Antarmuka Kasir
+                  </span>
+                  <span data-i18n="proj2_tag3" class="px-3 py-1 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD] text-[#334155] text-xs font-semibold">
+                    Integrasi Database
+                  </span>
+                </div>
+                <span class="text-xs font-bold text-[#0284C7] group-hover:text-[#0369A1] inline-flex items-center gap-1">
+                  <span data-i18n="btn_view_detail">Lihat Preview</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. SKILL SAYA (My Skills) - Kategori Rapi Tanpa Persentase/Progress Bar
+    ====================================================================== -->
+    <section id="skill" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <!-- Header Section -->
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+          <span data-i18n="skills_tag" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#E0F2FE] text-[#0284C7] text-xs font-bold uppercase tracking-wider">
+            Kompetensi Teknis
+          </span>
+          <h2 data-i18n="skills_title" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0F172A]">
+            Skill Saya
+          </h2>
+          <p data-i18n="skills_subtitle" class="text-[#334155] text-sm sm:text-base">
+            Daftar keahlian di bidang Teknik Jaringan Komputer dan Telekomunikasi (TJKT) serta teknologi informasi yang saya pelajari dan terapkan.
+          </p>
+        </div>
+
+        <!-- 3 Kategori Skill (Tanpa Persentase Angka maupun Progress Bar) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Kategori 1: Jaringan Komputer -->
+          <div class="bg-white rounded-3xl border border-[#BAE6FD] p-6 sm:p-7 shadow-soft hover:border-[#38BDF8] transition-all flex flex-col space-y-5">
+            <div class="flex items-center gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-[#E0F2FE] text-[#0284C7] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
+                </svg>
+              </div>
+              <h3 data-i18n="skill_cat1" class="text-lg font-extrabold text-[#0F172A] leading-snug">
+                Jaringan Komputer
+              </h3>
+            </div>
+
+            <ul class="space-y-2.5 text-sm font-medium text-[#334155]">
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c1_1">Konfigurasi Router &amp; Mikrotik</span>
+              </li>
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c1_2">Instalasi Jaringan LAN &amp; WLAN</span>
+              </li>
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c1_3">Pengkabelan UTP &amp; Fiber Optic</span>
+              </li>
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c1_4">Subnetting IP &amp; Troubleshooting Jaringan</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kategori 2: Database & Sistem -->
+          <div class="bg-white rounded-3xl border border-[#BAE6FD] p-6 sm:p-7 shadow-soft hover:border-[#38BDF8] transition-all flex flex-col space-y-5">
+            <div class="flex items-center gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-[#E0F2FE] text-[#0284C7] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <h3 data-i18n="skill_cat2" class="text-lg font-extrabold text-[#0F172A] leading-snug">
+                Database &amp; Sistem
+              </h3>
+            </div>
+
+            <ul class="space-y-2.5 text-sm font-medium text-[#334155]">
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c2_1">Perancangan &amp; Pengelolaan Database (MySQL)</span>
+              </li>
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c2_2">Pembuatan Query &amp; Relasi Tabel (ERD)</span>
+              </li>
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c2_3">Administrasi Sistem Operasi Windows &amp; Linux</span>
+              </li>
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c2_4">Perawatan &amp; Perakitan Perangkat Keras PC</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kategori 3: Perangkat Lunak & Web -->
+          <div class="bg-white rounded-3xl border border-[#BAE6FD] p-6 sm:p-7 shadow-soft hover:border-[#38BDF8] transition-all flex flex-col space-y-5">
+            <div class="flex items-center gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-[#E0F2FE] text-[#0284C7] flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                </svg>
+              </div>
+              <h3 data-i18n="skill_cat3" class="text-lg font-extrabold text-[#0F172A] leading-snug">
+                Perangkat Lunak &amp; Web
+              </h3>
+            </div>
+
+            <ul class="space-y-2.5 text-sm font-medium text-[#334155]">
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c3_1">Pengembangan Aplikasi Kasir (POS)</span>
+              </li>
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c3_2">HTML &amp; CSS Dasar</span>
+              </li>
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span>Cisco Packet Tracer &amp; Winbox</span>
+              </li>
+              <li class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD]">
+                <span class="w-2 h-2 rounded-full bg-[#0284C7] shrink-0"></span>
+                <span data-i18n="skill_c3_4">Microsoft Office &amp; Dokumentasi Teknis</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. SERTIFIKAT (Certificate) - Terhubung ke File sertif.jpeg
+    ====================================================================== -->
+    <section id="sertifikat" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto">
+        <!-- Header Section -->
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+          <span data-i18n="cert_tag" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#E0F2FE] text-[#0284C7] text-xs font-bold uppercase tracking-wider">
+            Pencapaian &amp; Kompetensi
+          </span>
+          <h2 data-i18n="cert_title" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0F172A]">
+            Sertifikat
+          </h2>
+          <p data-i18n="cert_subtitle" class="text-[#334155] text-sm sm:text-base">
+            Bukti sertifikasi resmi uji kompetensi keahlian di bidang jaringan komputer dan telekomunikasi.
+          </p>
+        </div>
+
+        <!-- Kartu Sertifikat UTK -->
+        <div class="bg-white rounded-3xl border border-[#BAE6FD] overflow-hidden shadow-soft hover:shadow-soft-lg transition-all">
+          <div class="grid grid-cols-1 md:grid-cols-12 items-center">
+
+            <!-- Area Visual Sertifikat (sertif.jpeg + Fallback Kartu Sertifikat Resmi) -->
+            <div
+              role="button"
+              tabindex="0"
+              onclick="openPreviewModal('sertifImg', 'sertifFallback', 'cert1')"
+              onkeydown="if(event.key==='Enter') this.click()"
+              class="md:col-span-7 relative aspect-[4/3] w-full bg-[#F4F9FF] overflow-hidden cursor-pointer border-b md:border-b-0 md:border-r border-[#BAE6FD] group"
+            >
+              <img
+                id="sertifImg"
+                src="sertif.jpeg"
+                alt="Sertifikat UTK Calinda Qumyllailla Putri"
+                class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                onerror="handleImageFallback(this, 'sertifFallback')"
+              />
+
+              <!-- Fallback Visual Kartu Sertifikat Resmi apabila sertif.jpeg belum ditemukan -->
+              <div
+                id="sertifFallback"
+                class="hidden w-full h-full bg-gradient-to-br from-[#F4F9FF] via-white to-[#E0F2FE] p-5 sm:p-7 flex flex-col items-center justify-center text-center relative"
+              >
+                <div class="w-full h-full border-2 border-dashed border-[#38BDF8] rounded-2xl p-4 sm:p-6 flex flex-col items-center justify-center bg-white/95 shadow-inner">
+                  <div class="w-14 h-14 rounded-2xl bg-[#E0F2FE] text-[#0284C7] flex items-center justify-center mb-3">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                    </svg>
+                  </div>
+                  <p data-i18n="cert_doc_label" class="text-[11px] font-bold uppercase tracking-widest text-[#0284C7]">
+                    Dokumen Kompetensi Resmi
+                  </p>
+                  <h4 data-i18n="cert1_title" class="text-base sm:text-lg font-extrabold text-[#0F172A] mt-1">
+                    Sertifikat UTK (Uji Terampil / Kompetensi)
+                  </h4>
+                  <p class="text-xs text-[#334155] mt-1 font-semibold">CALINDA QUMYLLAILA PUTRI</p>
+                  <p class="text-[11px] text-[#475569] mt-0.5">SMKN 1 Blitar • Jurusan TJKT</p>
+                  <span class="mt-3 px-3 py-1 rounded-full bg-[#E0F2FE] text-[#0284C7] text-[11px] font-semibold">
+                    File: sertif.jpeg
+                  </span>
+                </div>
+              </div>
+
+              <!-- Overlay Hover Preview -->
+              <div class="absolute inset-0 bg-[#0F172A]/0 group-hover:bg-[#0F172A]/20 transition-colors flex items-center justify-center">
+                <span data-i18n="zoom_label" class="opacity-0 group-hover:opacity-100 transition-opacity px-4 py-2 rounded-full bg-white/95 text-[#0F172A] text-xs font-bold shadow-md">
+                  Preview Layar Penuh
+                </span>
+              </div>
+            </div>
+
+            <!-- Keterangan & Tombol Preview Sertifikat -->
+            <div class="md:col-span-5 p-6 sm:p-8 space-y-5">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#F4F9FF] border border-[#BAE6FD] text-[#0284C7] text-xs font-bold">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span data-i18n="cert_badge">Tersertifikasi UTK</span>
+              </div>
+
+              <div class="space-y-2">
+                <h3 data-i18n="cert1_title" class="text-xl sm:text-2xl font-extrabold text-[#0F172A] leading-snug">
+                  Sertifikat UTK (Uji Terampil / Kompetensi)
+                </h3>
+                <p data-i18n="cert1_desc" class="text-[#334155] text-sm leading-relaxed">
+                  Sertifikat resmi hasil Uji Terampil / Kompetensi (UTK) yang memvalidasi penguasaan praktik jaringan komputer dan telekomunikasi di SMKN 1 Blitar.
+                </p>
+              </div>
+
+              <!-- Tombol Preview Layar Penuh -->
+              <div class="pt-1">
+                <button
+                  type="button"
+                  onclick="openPreviewModal('sertifImg', 'sertifFallback', 'cert1')"
+                  class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-[#0284C7] hover:bg-[#0369A1] text-white text-sm font-semibold shadow-soft hover:-translate-y-0.5 transition-all"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg>
+                  <span data-i18n="btn_view_cert">Lihat Sertifikat</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. KONTAK (Email: aloeloelinnn@gmail.com)
+    ====================================================================== -->
+    <section id="kontak" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto">
+        <div class="rounded-3xl bg-gradient-to-br from-[#E0F2FE] via-[#F4F9FF] to-[#E0F2FE] border border-[#BAE6FD] p-6 sm:p-10 lg:p-12 shadow-soft">
+          <div class="text-center max-w-2xl mx-auto mb-8 space-y-3">
+            <span data-i18n="contact_tag" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white text-[#0284C7] text-xs font-bold uppercase tracking-wider shadow-sm border border-[#BAE6FD]">
+              Mari Terhubung
+            </span>
+            <h2 data-i18n="contact_title" class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0F172A]">
+              Kontak Saya
+            </h2>
+            <p data-i18n="contact_subtitle" class="text-[#334155] text-sm sm:text-base">
+              Ingin berdiskusi seputar jaringan komputer, database, atau proyek kolaborasi? Silakan hubungi saya langsung melalui alamat email berikut.
+            </p>
+          </div>
+
+          <!-- Kartu Kontak Utama Fokus pada Email aloeloelinnn@gmail.com -->
+          <div class="max-w-xl mx-auto bg-white rounded-3xl border border-[#BAE6FD] p-6 sm:p-8 shadow-soft space-y-6">
+            <div class="flex flex-col sm:flex-row items-center sm:items-start text-center sm:text-left gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-[#E0F2FE] text-[#0284C7] border border-[#BAE6FD] flex items-center justify-center shrink-0">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div class="min-w-0 flex-1">
+                <p data-i18n="contact_email_label" class="text-xs font-bold uppercase tracking-wider text-[#0284C7]">
+                  Alamat Email
+                </p>
+                <p id="emailAddressText" class="text-base sm:text-xl font-extrabold text-[#0F172A] break-all mt-1">
+                  aloeloelinnn@gmail.com
+                </p>
+                <p data-i18n="contact_email_hint" class="text-xs sm:text-sm text-[#475569] mt-1">
+                  Klik tombol di bawah untuk mengirim email langsung atau menyalin alamat email.
+                </p>
+              </div>
+            </div>
+
+            <!-- Tombol Kirim Email & Salin Email -->
+            <div class="flex flex-col sm:flex-row items-center gap-3 pt-2 border-t border-[#E0F2FE]">
+              <a
+                href="mailto:aloeloelinnn@gmail.com"
+                class="w-full sm:flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-[#0284C7] hover:bg-[#0369A1] text-white text-sm font-semibold shadow-soft hover:-translate-y-0.5 transition-all"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+                <span data-i18n="btn_send_email">Kirim Email</span>
+              </a>
+
+              <button
+                type="button"
+                onclick="copyEmailToClipboard()"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-[#F4F9FF] hover:bg-[#E0F2FE] text-[#0284C7] border border-[#BAE6FD] text-sm font-semibold transition-colors"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span data-i18n="btn_copy">Salin Email</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       8. FOOTER
+  ====================================================================== -->
+  <footer class="border-t border-[#BAE6FD] bg-white/90 backdrop-blur-sm py-8 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto text-center">
+      <p class="text-sm font-medium text-[#334155]">
+        &copy; 2026 <span class="font-bold text-[#0F172A]">Calinda Qumyllailla Putri</span> &bull; SMKN 1 Blitar
+      </p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL PREVIEW LAYAR PENUH (Untuk Projek & Sertifikat)
+  ====================================================================== -->
+  <div
+    id="previewModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-[#0F172A]/70 backdrop-blur-sm"
+    onclick="if(event.target === this) closePreviewModal()"
+  >
+    <div class="modal-dialog-card bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-[#BAE6FD] transform transition-all">
+      <!-- Header Modal -->
+      <div class="px-6 py-4 bg-[#F4F9FF] border-b border-[#BAE6FD] flex items-center justify-between gap-4">
+        <h3 id="modalTitle" class="text-lg font-extrabold text-[#0F172A] truncate">
+          Preview
+        </h3>
+        <button
+          type="button"
+          onclick="closePreviewModal()"
+          aria-label="Tutup preview"
+          class="p-2 rounded-xl text-[#334155] hover:text-[#0F172A] hover:bg-[#E0F2FE] transition-colors"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Area Visual Gambar / Fallback di dalam Modal -->
+      <div id="modalVisualContainer" class="bg-[#E0F2FE]/50 flex items-center justify-center max-h-[65vh] overflow-auto p-4 sm:p-6">
+        <!-- Diisi secara dinamis oleh script.js -->
+      </div>
+
+      <!-- Keterangan Modal -->
+      <div class="px-6 py-4 bg-white border-t border-[#E0F2FE] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <p id="modalDescription" class="text-sm text-[#334155] leading-relaxed"></p>
+        <button
+          type="button"
+          data-i18n="btn_close"
+          onclick="closePreviewModal()"
+          class="shrink-0 px-5 py-2.5 rounded-xl bg-[#0284C7] hover:bg-[#0369A1] text-white text-xs font-bold transition-colors"
+        >
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       NOTIFIKASI TOAST DWIBAHASA (Saat Menyalin Email)
+  ====================================================================== -->
+  <div
+    id="toastNotification"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 bg-[#0F172A] text-white px-4 py-3 rounded-2xl shadow-lg border border-[#38BDF8]/30 flex items-center gap-2.5 text-sm font-medium"
+  >
+    <span class="w-6 h-6 rounded-full bg-[#0284C7]/30 text-[#38BDF8] flex items-center justify-center shrink-0">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+      </svg>
+    </span>
+    <span id="toastMessage">Email aloeloelinnn@gmail.com berhasil disalin!</span>
+  </div>
+
+  <!-- Script Interaktif Eksternal -->
+  <script src="script.js"></script>
+</body>
+</html>
